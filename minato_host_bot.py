@@ -117,7 +117,7 @@ def keep_alive():
 # --- CONFIGURATION (NORMAL / NO ENV) ---
 
 # 👇👇 YAHAN APNA BOT TOKEN PASTE KARO (quotes ke andar, @BotFather se mila hua) 👇👇
-BOT_TOKEN_HERE = "9183735405:AAE1S4A7KaxvD8iaGwCVmJc1do-q287tTTA"
+BOT_TOKEN_HERE = "9183735405:AAEnnkGOL9MbHFLhxWd6GtLVj9pr0nsE-Nw"
 # (Agar hosting ke env variable me BOT_TOKEN set hai to wo is line se upar priority lega)
 TOKEN = (os.getenv("BOT_TOKEN") or BOT_TOKEN_HERE).strip().strip('"').strip("'")
 if (not TOKEN):
